@@ -112,8 +112,15 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font
 th,td{padding:8px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
 th{font-size:14px;font-weight:600;color:var(--ink2);vertical-align:bottom;border-bottom:2px solid var(--navy)}
 th:first-child,td:first-child{text-align:left}
-td:last-child{font-weight:700}
-tr.on td{background:var(--cream)}
+td:last-child,tbody tr:last-child td{font-weight:700}
+thead th.ck{text-align:right}
+thead .g{border-bottom:0;text-align:center;font-size:15px;font-weight:700}
+thead .gk{background:var(--k);color:var(--navy)}thead .gn{background:var(--n);color:#fff}
+.ck{background:#fef1e4}.cn{background:#e7f4ea}.cs{background:#eef0f4}
+th.gn,th.gs,.cn,.cs{border-left:3px solid #fff}
+tr.on td{background:var(--cream)}tr.on .ck{background:#fbd5b0}tr.on .cn{background:#bce0c6}tr.on .cs{background:#d5d9e4}
+.uk{color:#9a4306}.un{color:#0f5c2f}
+.cs small{display:inline-block;min-width:3.6em;margin-left:6px;font-size:13px;font-weight:600;text-align:left}
 .foot{background:var(--navy);color:#e8ebf5;padding-block:40px 48px}
 .foot h2{color:#fff;margin-bottom:12px}
 .foot .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 56px}
@@ -125,7 +132,7 @@ tr.on td{background:var(--cream)}
 @media(max-width:899px){body.docked{padding-bottom:62px;background:var(--navy)}main{background:#fff}}
 @media(min-width:600px){:root{--px:1.5}.kpi{grid-template-columns:repeat(4,auto);justify-content:space-between}}
 @media(min-width:900px){:root{--px:2}.main{grid-template-columns:390px minmax(0,1fr);gap:48px;padding-top:40px}.dock{display:none}.stage{margin-top:0}.sun{top:120px}form{align-self:stretch}.out td{padding-block:2px;font-size:15px}}
-@media(max-width:599px){table{font-size:13px}th{font-size:13px;white-space:normal}th,td{padding:8px 4px}.time{gap:10px}.play{padding:0 12px}.sub{padding-inline:14px}.city{background-size:1440px 198px;height:198px}.sun{top:172px;width:46px;right:4%}.cloud{width:56px;margin-top:62px}}
+@media(max-width:599px){table{font-size:13px}th{font-size:13px;white-space:normal}th,td{padding:8px 4px}th{padding-inline:3px}thead .g{font-size:13px}.cs small{display:block;min-width:0;margin:0;font-size:11px;text-align:right}.time{gap:10px}.play{padding:0 12px}.sub{padding-inline:14px}.city{background-size:1440px 198px;height:198px}.sun{top:172px;width:46px;right:4%}.cloud{width:56px;margin-top:62px}}
 @media(prefers-reduced-motion:reduce){.cloud{animation:none}}
 </style>
 </head>
@@ -186,8 +193,8 @@ tr.on td{background:var(--cream)}
     </section>
     <section>
   <h2>Detail per tahun</h2>
-  <p class="note">Dalam juta rupiah. Selisih positif berarti Kevin unggul, negatif berarti Nando unggul.</p>
-  <div class="scroll"><table><thead><tr><th>Tahun</th><th>Nilai rumah</th><th>Sisa utang</th><th>Kevin</th><th>Nando</th><th>Selisih</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <p class="note">Dalam juta rupiah. Kolom selisih menyebut siapa yang unggul: positif berarti Kevin, negatif berarti Nando.</p>
+  <div class="scroll"><table><thead><tr><th rowspan="2" scope="col">Tahun</th><th class="g gk" colspan="3" scope="colgroup">Kevin · KPR</th><th class="g gn" scope="colgroup">Nando</th><th class="gs cs" rowspan="2" scope="col">Selisih</th></tr><tr><th class="ck" scope="col">Nilai rumah</th><th class="ck" scope="col">Sisa utang</th><th class="ck" scope="col">Kekayaan</th><th class="cn" scope="col">Tabungan</th></tr></thead><tbody id="tb"></tbody></table></div>
 </section>
   </div>
 </div>
@@ -304,7 +311,7 @@ function tampil(){
   $('warn').textContent='Sewa sempat lebih besar dari uang keluar Kevin, jadi di bulan-bulan itu Nando mengambil dari tabungannya.';
   $('m1').textContent=uang(R.cicilan,2);$('m2').textContent=uang(a.sewa,2);$('m3').textContent=uang(R.total,2);$('m4').textContent=uang(R.setor1,2);
   const j=x=>nf(x/1e6,1);
-  $('tb').innerHTML=R.rows.map(r=>`<tr><td>${r.t}</td><td>${j(r.rumah)}</td><td>${j(r.utang)}</td><td>${j(r.kevin)}</td><td>${j(r.nando)}</td><td>${j(r.selisih)}</td></tr>`).join('');
+  $('tb').innerHTML=R.rows.map(r=>`<tr><td>${r.t}</td><td class="ck">${j(r.rumah)}</td><td class="ck">${j(r.utang)}</td><td class="ck">${j(r.kevin)}</td><td class="cn">${j(r.nando)}</td><td class="cs ${r.selisih>0?'uk':r.selisih<0?'un':''}">${j(r.selisih)}<small>${r.selisih>0?'Kevin':r.selisih<0?'Nando':'Seri'}</small></td></tr>`).join('');
   baris();
   $('d1').textContent=win;$('d2').textContent=R.impas===null?'':'Titik impas '+nf(R.impas*100,2)+'% per tahun';
   $('dimg').src=kv||seri?FK:FN;
