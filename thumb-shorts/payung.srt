@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:03,400
+Kalau hujan, payungmu harusnya lurus atau miring?
+
+2
+00:00:03,440 --> 00:00:04,920
+Hujannya turun lurus.
+
+3
+00:00:05,040 --> 00:00:06,360
+Payung Alya lurus,
+
+4
+00:00:06,400 --> 00:00:08,080
+payung Nando miring ke depan.
+
+5
+00:00:08,160 --> 00:00:10,080
+Waktu diam, Alya kering.
+
+6
+00:00:10,160 --> 00:00:12,120
+Nando, tas punggungnya basah!
+
+7
+00:00:12,240 --> 00:00:13,840
+Satu kosong buat Alya.
+
+8
+00:00:13,920 --> 00:00:15,620
+Sekarang dua-duanya jalan.
+
+9
+00:00:15,680 --> 00:00:17,040
+Lho, kok kebalik?
+
+10
+00:00:17,080 --> 00:00:18,040
+Nando kering,
+
+11
+00:00:18,080 --> 00:00:19,960
+ujung celana Alya malah basah.
+
+12
+00:00:20,000 --> 00:00:20,980
+Satu sama!
+
+13
+00:00:21,040 --> 00:00:22,900
+Soalnya waktu kamu maju,
+
+14
+00:00:22,920 --> 00:00:24,900
+hujannya seolah datang dari depan.
+
+15
+00:00:24,920 --> 00:00:27,120
+Hujan yang lurus jadi terasa miring.
+
+16
+00:00:27,160 --> 00:00:28,360
+Hujannya turun sekitar
+
+17
+00:00:28,400 --> 00:00:29,800
+delapan meter per detik.
+
+18
+00:00:29,810 --> 00:00:30,540
+Mereka jalan
+
+19
+00:00:30,560 --> 00:00:32,260
+satu setengah meter per detik.
+
+20
+00:00:32,290 --> 00:00:33,760
+Dua panah ini digabung,
+
+21
+00:00:33,800 --> 00:00:35,500
+jadinya satu panah miring.
+
+22
+00:00:35,550 --> 00:00:37,280
+Nah, ini namanya vektor.
+
+23
+00:00:37,320 --> 00:00:38,880
+Jadi dua-duanya benar.
+
+24
+00:00:38,920 --> 00:00:40,280
+Diam, lurus.
+
+25
+00:00:40,320 --> 00:00:41,560
+Jalan, miring.
+
+26
+00:00:41,600 --> 00:00:42,840
+Makin cepat jalannya,
+
+27
+00:00:42,880 --> 00:00:44,280
+makin miring payungnya.
+
+28
+00:00:44,320 --> 00:00:46,400
+Terus, kalau payungnya lebih lebar?
+
+29
+00:00:46,440 --> 00:00:48,080
+Yang basah jadi lebih sedikit.
+
+30
+00:00:48,130 --> 00:00:50,200
+Tapi hujannya tetap terasa miring,
+
+31
+00:00:50,280 --> 00:00:52,340
+jadi payungnya tetap perlu dimiringin.
+
+32
+00:00:52,400 --> 00:00:54,360
+Sekarang, coba jawab lagi...
